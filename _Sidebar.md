@@ -1,2 +1,2 @@
 [Home](Home)
-[Getting started](Getting started)
+[Getting started](https://github.com/ADlhyOB/web-page-repo/wiki/Getting-started)
